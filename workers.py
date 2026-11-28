@@ -1,5 +1,5 @@
 import sys
-def wages(day,daily,bonus=200):
+def wages(day,daily,bonus=0):
     return day*daily+bonus
 if __name__ == '__main__':
     
@@ -9,4 +9,4 @@ if __name__ == '__main__':
     print("day: ",day)
     print("daily: ",daily)
     print("name: ",name)
-    print("total wages: ",wages(day,daily,bonus=200))
+    print("total wages: ",wages(day,daily,200))
